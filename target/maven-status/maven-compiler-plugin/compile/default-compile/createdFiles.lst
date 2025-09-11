@@ -1,0 +1,6 @@
+com\glmapper\ai\chat\deepseek\configs\DeepseekChatClientConfigs.class
+com\glmapper\ai\chat\deepseek\controller\ChatController.class
+com\glmapper\ai\chat\deepseek\advisors\SimpleMetricAdvisor.class
+com\glmapper\ai\chat\deepseek\configs\MetricConfigs.class
+com\glmapper\ai\chat\deepseek\DsChatApplication.class
+com\glmapper\ai\chat\deepseek\prompts\PromptTemplateService.class
